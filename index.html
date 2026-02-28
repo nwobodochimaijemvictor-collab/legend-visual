@@ -1,0 +1,190 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LEGEND NCV — Frontend Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f2330;
+      --panel:#0e2a36;
+      --accent:#1fb6ff;
+      --muted:#98a6b3;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Poppins',system-ui,Segoe UI,Roboto,Helvetica,Arial;}
+    body{background:linear-gradient(180deg,var(--bg) 0%, #07121a 100%);color:#dfeef6}.nav{max-width:1100px;margin:32px auto 0;padding:0 28px;display:flex;align-items:center;justify-content:space-between}
+.logo{position: relative; font-weight:600;font-size: 25px;text-decoration:none; color:#ffffff}
+.logo::before{
+  content: '';
+  position:absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: #081b29;
+  animation: showRight 1s ease forwards;
+  animation-delay: .4s;
+}
+.menu{display:flex;gap:22px;align-items:center}
+.menu a{color:rgba(255,255,255,0.75);text-decoration:none;font-weight:500;font-size:14px}
+.menu a.active{color:var(--accent)}
+
+.hero{max-width:1100px;margin:36px auto;padding:36px;border-radius:8px;display:flex;gap:32px;align-items:center;min-height:420px}
+.left{flex:1}
+.eyebrow{color:var(--muted);font-weight:600;position: relative; margin-bottom:8px}
+.eyebrow::before{
+  content: '';
+  position:absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: #081b29;
+  animation: showRight 1s ease forwards;
+  animation-delay: 1s;
+}
+h1{font-size:40px;margin:6px 0 6px;line-height:1.05}
+h1 strong{font-weight:800;position: relative;}
+.role{color:var(--accent);font-weight:700;margin-bottom:18px}
+home-content.role::before{
+  content: '';
+  position:absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: #081b29;
+  animation: showRight 1s ease forwards;
+  animation-delay: 1s;
+}
+p.h3{color:rgba(255,255,255,0.85);max-width:600px;line-height:1.6}
+ home-content.h3::before{
+  content: '';
+  position:absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: #081b29;
+  animation: showRight 1s ease forwards;
+  animation-delay: 1s;
+
+}
+
+.btn-row{margin-top:22px;display:flex;gap:12px}
+.btn{padding:12px 20px;border-radius:8px;font-weight:700;border:2px solid transparent;cursor:pointer}
+.btn.primary{background:var(--accent);color:#04202a;border-color:transparent}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid rgba(31,182,255,0.12)}
+
+.btnbox{display:;gap:12px;margin-top:26px}
+.btn-box a{width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,0.04)}
+
+.right{width:420px;height:420px;position:relative;border-radius:8px;overflow:hidden;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.1));display:flex;align-items:center;justify-content:center;
+z-index:-1; transition: 0.5;
+overflow: hidden;}
+.portrait{position:absolute;inset:0;background-position:center;background-size:cover;display: flex;
+  align-items: center; filter:redscale(30%):contrast(85%):brightness(60%)}
+.portrait::after{
+  content:'';position:absolute;right:18%;top:20%;width:220px;height:260px;background:
+    radial-gradient(closest-side, rgba(31,182,255,0.22), transparent 60%),
+    linear-gradient(90deg, rgba(31,182,255,0.18), rgba(31,182,255,0.05));
+  mix-blend-mode:screen;transform:skewX(-8deg) rotate(-6deg);opacity:0.95;border-radius:8px;pointer-events:none}
+
+.stripe{position:absolute;right:18%;top:18%;width:6px;height:220px;background:linear-gradient(180deg,var(--accent),rgba(31,182,255,0.25));border-radius:4px;transform:rotate(-8deg);box-shadow:0 0 40px rgba(31,182,255,0.12)}
+.stripe.s2{right:14%;top:36%;height:160px;transform:rotate(-4deg);opacity:0.9}
+.stripe.s3{right:10%;top:48%;height:90px;transform:rotate(-2deg);opacity:0.75}
+
+.footer-cta{max-width:1100px;margin:18px auto;padding:0 28px;display:flex;justify-content:flex-start}
+
+@media(max-width:900px){
+  .hero{flex-direction:column;align-items:flex-start;padding:28px}
+  .right{width:100%;height:320px}
+}
+.portrait-imghover {
+  position: absolute;
+  top: 0;
+  right: 30px;
+  width: 450px;
+  height: 100%;
+  background: transparent;
+  border: 2px  #081b29;
+  transition: 2.5s;
+}
+.portrait-imghover:hover{
+  background: #081b29;
+  opacity: 4.0;
+}
+.portrait-imghover:before{
+  content: '';
+  position:absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: #081b29;
+  animation: showRight 1s ease forwards;
+  animation-delay: 3s;
+  z-index: 2;
+}
+
+/*keyframes animation */
+@keyframes showRight {
+  100%{
+    width: 0;
+  }
+}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">LEGEND NCV</div>
+    <nav class="menu">
+      <a class="active" href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Legend</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>  <main class="hero">
+    <div class="left">
+      <div class="eyebrow">Hi, I'm</div>
+      <h1><strong>LEGEND NCV</strong></h1>
+      <div class="role">Frontend Developer</div>
+      <p class="h3"><h3>With Legend NCV, creativity has no boundaries.
+We design powerful visuals, build smart technology, and craft unforgettable media experiences.
+Our mission is to transform imagination into impact — merging innovation with artistry to build brands, software, and sounds that stand the test of time.
+Legend NCV — The future of creativity, today.</h3><h4>“Where creativity becomes legend.”<br>
+“Born to create. Built to last.”<br>
+“NCV — The Making of a Legend.”<br>
+“Design. Code. Inspire. Legend NCV.”<br>
+“Turning imagination into impact.”<br>
+“A legend in motion.”<br>
+“Defining greatness, one creation at a time.”</h4><h5>slogan “Creating. Coding. Inspiring. Legendary.”</h5>
+</p><div class="btn-row">
+    <button class="btn primary">Hire Me</button>
+    <button class="btn ghost">Let's Talk</button>
+  </div>
+
+  <div class="btn-box a">
+    <a href="#" aria-label="twitter" title="Twitter">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M23 4.999c-.8.35-1.66.59-2.57.7.93-.56 1.64-1.45 1.98-2.51-.87.52-1.84.9-2.87 1.1C19.39 3 18.09 2.5 16.67 2.5c-2.2 0-3.98 1.77-3.98 3.96 0 .31.03.62.1.91C8.53 7.1 5.3 5.38 3.11 2.61c-.34.58-.53 1.25-.53 1.97 0 1.36.7 2.56 1.76 3.26-.65-.02-1.26-.2-1.78-.5v.05c0 1.9 1.35 3.48 3.15 3.84-.33.09-.68.14-1.04.14-.25 0-.5-.02-.74-.07.51 1.6 2 2.77 3.77 2.81C6.9 18.4 4.86 19.12 2.66 19.12c-.34 0-.67-.02-.99-.06C1.92 20.25 3.44 21 5.22 21c6.28 0 9.72-5.2 9.72-9.71v-.44c.67-.48 1.25-1.08 1.71-1.76-.62.27-1.29.46-1.98.56.72-.44 1.27-1.13 1.53-1.95z" fill="currentColor"/></svg>
+    </a>
+    <a href="#" aria-label="facebook" title="Facebook">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M22 12a10 10 0 10-11.5 9.9v-7h-2.3v-2.9h2.3V9.4c0-2.3 1.36-3.6 3.44-3.6.99 0 2.02.17 2.02.17v2.2h-1.12c-1.1 0-1.45.69-1.45 1.4v1.67h2.47l-.4 2.9h-2.07v7A10 10 0 0022 12z" fill="currentColor"/></svg>
+    </a>
+    <a href="#" aria-label="linkedin" title="LinkedIn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M20.45 20.45h-3.6v-5.47c0-1.3-.02-2.98-1.82-2.98-1.82 0-2.1 1.42-2.1 2.89v5.56h-3.6V9h3.45v1.56h.05c.48-.91 1.65-1.86 3.4-1.86 3.63 0 4.3 2.39 4.3 5.5v6.7zM5.34 7.43a2.09 2.09 0 110-4.18 2.09 2.09 0 010 4.18zM7.14 20.45H3.54V9h3.6v11.45z" fill="currentColor"/></svg>
+    </a>
+  </div>
+</div>
+
+<div class="right" aria-hidden>
+  <div class="portrait" id="portrait" style="background-image:url('1769156066300.jpg')"></div>
+
+  </main>  <div class="footer-cta"></div>
+  <span class="portrait-imghover"></span>
+</body>
+</html>
